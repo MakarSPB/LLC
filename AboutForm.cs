@@ -1,4 +1,4 @@
-using System;
+﻿using System;
 using System.Diagnostics;
 using System.Drawing;
 using System.Windows.Forms;
@@ -9,7 +9,7 @@ namespace LinuxClipboard
     {
         public AboutForm(AppSettings settings)
         {
-            Text = "О программе — LinuxClipboard";
+            Text = "О программе — LLC";
             Size = new Size(420, 310);
             FormBorderStyle = FormBorderStyle.FixedDialog;
             MaximizeBox = false;
@@ -29,7 +29,7 @@ namespace LinuxClipboard
             // Название и версия
             var lblTitle = new Label
             {
-                Text = "LinuxClipboard v1.2",
+                Text = "LLC",
                 Font = new Font(Font.FontFamily, 12, FontStyle.Bold),
                 Location = new Point(80, 20),
                 AutoSize = true

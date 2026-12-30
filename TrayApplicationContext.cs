@@ -1,4 +1,4 @@
-using System;
+﻿using System;
 using System.Diagnostics;
 using System.Drawing;
 using System.IO;
@@ -49,7 +49,7 @@ namespace LinuxClipboard
             _hookID = SetHook(_proc);
         }
 
-        private string GetTrayTooltip() => settings.IsEnabled ? "LinuxClipboard (Активен)" : "LinuxClipboard (Пауза)";
+        private string GetTrayTooltip() => settings.IsEnabled ? "LLC — Linux-Like Clipboard (Активен)" : "LLC — Linux-Like Clipboard (Пауза)";
 
         private ContextMenuStrip CreateContextMenu()
         {
@@ -363,7 +363,7 @@ namespace LinuxClipboard
         }
 
         private void ShowNotification(string message) =>
-            trayIcon.ShowBalloonTip(2000, "LinuxClipboard", message, ToolTipIcon.Info);
+            trayIcon.ShowBalloonTip(2000, "LLC", message, ToolTipIcon.Info);
 
         // --- WinAPI Импорты ---
         private const int WH_MOUSE_LL = 14;

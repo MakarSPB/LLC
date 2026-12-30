@@ -1,4 +1,4 @@
-using System;
+﻿using System;
 using System.Threading;
 using System.Windows.Forms;
 
@@ -19,7 +19,7 @@ namespace LinuxClipboard
             }
             catch (Exception ex)
             {
-                MessageBox.Show($"Ошибка запуска: {ex.Message}", "LinuxClipboard", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                MessageBox.Show($"Ошибка запуска: {ex.Message}", "LLC", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
         }
     }

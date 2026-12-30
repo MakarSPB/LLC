@@ -1,4 +1,4 @@
-using System;
+﻿using System;
 using System.Drawing;
 using System.Linq;
 using System.Windows.Forms;
@@ -28,13 +28,13 @@ namespace LinuxClipboard
         private CheckBox chkAutoStart;
 
         private const string RegistryRunPath = @"SOFTWARE\Microsoft\Windows\CurrentVersion\Run";
-        private const string AppRegistryName = "LinuxClipboard";
+        private const string AppRegistryName = "LLC";
 
         public SettingsForm(AppSettings settings)
         {
             _settings = settings;
 
-            Text = "Настройки — LinuxClipboard";
+            Text = "Настройки — LLC";
             Size = new Size(460, 490);
             FormBorderStyle = FormBorderStyle.FixedDialog;
             MaximizeBox = false;
@@ -137,7 +137,7 @@ namespace LinuxClipboard
             // 5. Автозапуск
             chkAutoStart = new CheckBox
             {
-                Text = "Запускать LinuxClipboard вместе с Windows",
+                Text = "Запускать LLC вместе с Windows",
                 Location = new Point(20, 372),
                 AutoSize = true,
                 Checked = IsAutoStartEnabled()
